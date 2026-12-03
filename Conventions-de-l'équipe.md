@@ -30,11 +30,11 @@ chore(release): version 1.0.0
 | Auteur | Relecteur par défaut |
 |---|---|
 | M1 (Ahmadou) | M2 (Franck) |
-| M2 (Franck) | M3 (Cabrel) |
-| M3 (Cabrel) | M4 (Geofred) |
+| M2 (Franck) | M6 (Georges-Roland) |
+| M3 (Cabrel) | M7 (Bradley) |
 | M4 (Geofred) | M5 (Ryan) |
-| M5 (Ryan) | M6 (Georges) |
-| M6 (Georges) | M7 (Bradley) |
+| M5 (Ryan) | M3 (Cabrel) |
+| M6 (Georges-Roland) | M4 (Geofred) |
 | M7 (Bradley) | M1 (Ahmadou) |
 
 Le relecteur commente vraiment (question, suggestion, vérification des tests). Fusion par **merge commit** uniquement, branche supprimée ensuite.

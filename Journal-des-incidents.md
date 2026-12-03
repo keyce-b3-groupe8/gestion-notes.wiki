@@ -6,7 +6,7 @@ Chaque incident suit le même format : **constat**, **diagnostic** (commandes ut
 
 ## Incident 1 — La v1.0.0 plante sur un fichier enregistré par Excel
 
-- **Date** : JJ/MM/2026 — **Signalé par** : <utilisateur / membre> — **Issue** : #<n> — **Traité par** : M6 (Georges), relu par M7 (7e membre)
+- **Date** : 03/12/2026 — **Signalé par** : Cabrel (test avec un fichier enregistré par Excel) — **Issue** : #44 — **Traité par** : Cabrel (hotfix), relu par Ahmadou
 
 **Constat.** Un fichier de notes enregistré depuis Excel au format « CSV UTF-8 » fait planter la v1.0.0 :
 
@@ -40,7 +40,7 @@ git push origin v1.0.1                # → release v1.0.1 + site mis à jour au
 gh pr create --base develop --head hotfix/1.0.1 --title "chore: report du hotfix 1.0.1 dans develop"
 ```
 
-**Suivi.** Test de non-régression `test_lecture_utf8_avec_bom` ajouté. Release v1.0.1 publiée, site à jour, correctif reporté dans `develop`.
+**Suivi.** Test de non-régression `test_lecture_utf8_avec_bom` ajouté (38 tests au total). Hotfix : PR #49 fusionnée dans `main`, tag `v1.0.1` publié avec ses deux fichiers, correctif reporté dans `develop` par la PR #52 (issue #44 fermée). Le site a été reconstruit à la main sur `main` : le déclenchement automatique échoue sur `develop`, dette tracée dans l'issue #50.
 
 ---
 
